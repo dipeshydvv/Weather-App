@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App - Lab 7</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="weather-container">
+    <h1>🌤 Weather App</h1>
+
+    <input type="text" id="city-input" placeholder="Enter city name..." />
+    <button id="search-btn">Search</button>
+
+    <div class="result" id="weather-result">
+      <p>Enter a city name and click search to view weather.</p>
+    </div>
+
+    <div class="forecast">
+      <h2>3-Day Weather Forecast</h2>
+      <div class="forecast-days" id="forecast-days">
+        
+        <div class="day-card">
+          <div class="day-date">Monday, May 25</div>
+          <div class="day-weather-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png" alt="Weather Icon" />
+          </div>
+          <div class="day-temperature">25°C</div>
+          <div class="day-description">Partly Cloudy</div>
+        </div>
+
+        <div class="day-card">
+          <div class="day-date">Tuesday, May 26</div>
+          <div class="day-weather-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/1146/1146869.png" alt="Weather Icon" />
+          </div>
+          <div class="day-temperature">28°C</div>
+          <div class="day-description">Sunny</div>
+        </div>
+
+        <div class="day-card">
+          <div class="day-date">Wednesday, May 27</div>
+          <div class="day-weather-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/1163/1163624.png" alt="Weather Icon" />
+          </div>
+          <div class="day-temperature">22°C</div>
+          <div class="day-description">Rainy</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
